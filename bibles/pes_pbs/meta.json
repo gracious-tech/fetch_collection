@@ -2,7 +2,7 @@
     "name": {
         "local": "ترجمه قدیم",
         "local_abbrev": "",
-        "english": "Old Persion Bible",
+        "english": "Old Persian Bible",
         "english_abbrev": "OPB"
     },
     "year": 1895,
@@ -27,5 +27,7 @@
         "updated": "2015-04-21",
         "revision": 0
     },
-    "tags": []
+    "tags": ["literal2"],
+    "description": "The classic Persian Bible (1895), still widely used",
+    "description_local": "ترجمهٔ کلاسیک کتاب مقدس فارسی (۱۸۹۵) که هنوز رایج است"
 }

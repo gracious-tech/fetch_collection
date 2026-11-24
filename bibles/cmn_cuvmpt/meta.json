@@ -1,6 +1,6 @@
 {
     "name": {
-        "local": "現代標點和和本",
+        "local": "現代標點和合本",
         "local_abbrev": "CUVMPT",
         "english": "Chinese Union Version Modern Punctuation (Traditional Script)",
         "english_abbrev": "CUVMPT"
@@ -28,5 +28,7 @@
         "updated": "2022-07-07",
         "revision": 2
     },
-    "tags": []
+    "tags": ["archaic", "literal2"],
+    "description": "The classic 1919 Union Version with modern punctuation",
+    "description_local": "加上現代標點符號的1919年經典和合本"
 }

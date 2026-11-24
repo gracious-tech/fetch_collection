@@ -2,7 +2,7 @@
     "name": {
         "local": "Open Nova Bíblia Viva",
         "local_abbrev": "NBV",
-        "english": "",
+        "english": "Open New Living Bible",
         "english_abbrev": ""
     },
     "year": 2007,
@@ -28,5 +28,7 @@
         "updated": "2025-05-15",
         "revision": 1
     },
-    "tags": []
+    "tags": ["literal4"],
+    "description": "An easy-to-read translation in everyday Brazilian Portuguese",
+    "description_local": "Uma tradução fácil de ler em português brasileiro do dia a dia"
 }
