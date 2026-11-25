@@ -25,9 +25,13 @@
         "service": "dbl",
         "format": "usx",
         "url": "https://api.library.bible/v1/content-entries/317e03834065a236/zip",
-        "updated": "2026-02-13",
-        "revision": 1
+        "updated": "2026-11-19",
+        "revision": 4
     },
-    "tags": ["recommended", "alex", "literal3"],
+    "tags": [
+        "recommended",
+        "alex",
+        "literal3"
+    ],
     "description": "A modern translation by biblical scholars for general use and free distribution"
 }
