@@ -1,8 +1,8 @@
 {
     "name": {
-        "local": "Kinh Thánh (1925)",
+        "local": "Kinh Thánh 1925 (chính tả hiện đại)",
         "local_abbrev": "KT",
-        "english": "Vietnamese Bible (1925)",
+        "english": "Vietnamese Bible 1925 (modernized spelling)",
         "english_abbrev": "KT"
     },
     "year": 1925,
@@ -14,7 +14,7 @@
                 "url": "https://commons.wikimedia.org/wiki/File:Kinh_Thanh_Cuu_Uoc_Va_Tan_Uoc_1925.pdf"
             }
         ],
-        "attribution": "William & Grace Cadman",
+        "attribution": "W. & G. Cadman, J. Olsen, Phan Khôi, Trần Văn Dõng",
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Kinh_Thanh_Cuu_Uoc_Va_Tan_Uoc_1925.pdf"
     },
     "ids": {
@@ -24,11 +24,13 @@
         "service": "manual",
         "format": "usfm",
         "url": null,
-        "updated": "2020-12-30",
+        "updated": "2026-12-22",
         "revision": 0
     },
-    "notes": "Public domain text of the 1925 first printing (BFBS Shanghai 1925, scan linked in license), including its original section headings, paragraphing and merged verse ranges, spot-checked against the scan. Uses modern hyphenation (as read in churches today). Replaced eBible vie1934 which had encoding errors (e.g. 'Aùp' for 'Áp') and typos.",
-    "tags": ["literal2"],
-    "description": "The classic Vietnamese Bible (1925), still the most widely used",
-    "description_local": "Bản Kinh Thánh tiếng Việt truyền thống (1925), vẫn được dùng rộng rãi nhất"
+    "notes": "Public domain text of the 1925 first printing (scan linked in license), with its section headings, paragraphing, footnotes and verse ranges, checked against the scan. Old spellings and a few obsolete words are updated by documented rules, hyphens are removed from ordinary words, and misprints and 11 apparent slips are corrected. Every change is listed at https://github.com/gracious-tech/kinh_thanh. The original spelling is in vie_1925.",
+    "tags": [
+        "literal2"
+    ],
+    "description": "The traditional Vietnamese Bible (1925) in modernized spelling, similar to the one most used today",
+    "description_local": "Bản Kinh Thánh tiếng Việt truyền thống (1925) với chính tả hiện đại"
 }
