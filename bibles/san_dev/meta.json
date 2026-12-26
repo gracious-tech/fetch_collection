@@ -5,7 +5,7 @@
         "english": "Sanskrit Bible in Devanagari Script",
         "english_abbrev": "SBDev"
     },
-    "year": 2018,
+    "year": 1851,
     "direction": "ltr",
     "script": "Deva",
     "copyright": {
@@ -29,5 +29,8 @@
         "updated": "2018-09-26",
         "revision": 6
     },
-    "tags": []
+    "tags": [
+        "byz"
+    ],
+    "description": "The 1851 New Testament by Baptist missionaries in Calcutta, in Devanagari script"
 }

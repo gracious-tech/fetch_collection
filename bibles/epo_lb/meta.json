@@ -5,7 +5,7 @@
         "english": "The Holy Bible in Esperanto (1910)",
         "english_abbrev": "LB"
     },
-    "year": 1910,
+    "year": 1926,
     "direction": "ltr",
     "copyright": {
         "licenses": [
@@ -27,5 +27,9 @@
         "updated": "2020-02-13",
         "revision": 0
     },
-    "tags": []
+    "tags": [
+        "literal2"
+    ],
+    "description": "The classic Esperanto Bible, with the Old Testament translated by L. L. Zamenhof",
+    "description_local": "La klasika Esperanta Biblio, kun la Malnova Testamento tradukita de L. L. Zamenhof"
 }

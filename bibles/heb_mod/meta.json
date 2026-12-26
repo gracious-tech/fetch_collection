@@ -5,7 +5,7 @@
         "english": "Franz Delitzsch Translation",
         "english_abbrev": "FD"
     },
-    "year": 1892,
+    "year": 1877,
     "direction": "rtl",
     "copyright": {
         "licenses": [
@@ -27,5 +27,9 @@
         "updated": "2022-06-14",
         "revision": 0
     },
-    "tags": []
+    "tags": [
+        "byz"
+    ],
+    "description": "Franz Delitzsch's Hebrew New Testament together with the Hebrew Old Testament",
+    "description_local": "הברית החדשה בתרגום פרנץ דליטש, יחד עם התנ״ך"
 }

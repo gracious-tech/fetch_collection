@@ -5,7 +5,7 @@
         "english": "Bible in Basic English (1964)",
         "english_abbrev": "BBE"
     },
-    "year": 1964,
+    "year": 1949,
     "direction": "ltr",
     "copyright": {
         "licenses": [
@@ -27,5 +27,10 @@
         "updated": "2020-04-17",
         "revision": 0
     },
-    "tags": ["archaic"]
+    "tags": [
+        "archaic",
+        "alex",
+        "literal3"
+    ],
+    "description": "Simple English with a vocabulary of about 1,000 words"
 }

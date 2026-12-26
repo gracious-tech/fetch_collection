@@ -5,7 +5,7 @@
         "english": "Sanskrit Bible in Punjabi Script",
         "english_abbrev": "SBPun"
     },
-    "year": 2018,
+    "year": 1851,
     "direction": "ltr",
     "script": "Guru",
     "copyright": {
@@ -29,5 +29,8 @@
         "updated": "2018-09-26",
         "revision": 1
     },
-    "tags": []
+    "tags": [
+        "byz"
+    ],
+    "description": "The 1851 New Testament by Baptist missionaries in Calcutta, in Punjabi script"
 }

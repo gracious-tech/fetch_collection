@@ -1,8 +1,8 @@
 {
     "name": {
-        "local": "Barkley Bible Portions",
+        "local": "Barkly Bible Portions",
         "local_abbrev": "BARK",
-        "english": "Barkley Bible Portions",
+        "english": "Barkly Bible Portions",
         "english_abbrev": "BARK"
     },
     "year": 2024,
@@ -29,5 +29,6 @@
     },
     "tags": [
         "niche"
-    ]
+    ],
+    "description": "Portions in the Barkly dialect of English, spoken in Australia"
 }

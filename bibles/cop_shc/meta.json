@@ -8,16 +8,18 @@
     "year": 2006,
     "direction": "ltr",
     "copyright": {
-        "licenses": [{
-            "license": {
-                "forbid_attributionless": true,
-                "forbid_derivatives": true,
-                "forbid_commercial": true,
-                "forbid_limitless": false,
-                "forbid_other": false
-            },
-            "url": "https://ebible.org/Scriptures/details.php?id=copshc"
-        }],
+        "licenses": [
+            {
+                "license": {
+                    "forbid_attributionless": true,
+                    "forbid_derivatives": true,
+                    "forbid_commercial": true,
+                    "forbid_limitless": false,
+                    "forbid_other": false
+                },
+                "url": "https://ebible.org/Scriptures/details.php?id=copshc"
+            }
+        ],
         "attribution": "Copyright © 2000-2006 J Warren Wells",
         "attribution_url": "https://ebible.org/Scriptures/details.php?id=copshc"
     },
@@ -31,5 +33,8 @@
         "updated": "2014-09-16",
         "revision": 0
     },
-    "tags": []
+    "tags": [
+        "alex"
+    ],
+    "description": "The New Testament in Sahidic, the ancient southern dialect of Coptic"
 }

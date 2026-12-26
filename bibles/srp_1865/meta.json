@@ -5,7 +5,7 @@
         "english": "Serbian Bible",
         "english_abbrev": "SB"
     },
-    "year": 1865,
+    "year": 1868,
     "direction": "ltr",
     "script": "Latn",
     "copyright": {
@@ -28,5 +28,10 @@
         "updated": "2026-01-03",
         "revision": 0
     },
-    "tags": []
+    "tags": [
+        "byz",
+        "literal2"
+    ],
+    "description": "The classic Serbian Bible by Karadžić and Daničić, lightly modernized",
+    "description_local": "Klasičan srpski prevod Karadžića i Daničića, blago modernizovan"
 }

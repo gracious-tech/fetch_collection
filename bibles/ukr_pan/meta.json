@@ -5,7 +5,7 @@
         "english": "Ukrainian Bible (P. Kulish)",
         "english_abbrev": "UBPK"
     },
-    "year": 1905,
+    "year": 1903,
     "direction": "ltr",
     "copyright": {
         "licenses": [
@@ -27,5 +27,10 @@
         "updated": "2025-01-31",
         "revision": 0
     },
-    "tags": []
+    "tags": [
+        "byz",
+        "literal2"
+    ],
+    "description": "The first complete Bible in Ukrainian, by Kulish, Puluj and Nechuy-Levytsky",
+    "description_local": "Перша повна Біблія українською мовою, переклад Куліша, Пулюя та Нечуя-Левицького"
 }

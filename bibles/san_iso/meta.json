@@ -5,7 +5,7 @@
         "english": "Sanskrit Bible in ISO Script",
         "english_abbrev": "SBISO"
     },
-    "year": 2018,
+    "year": 1851,
     "direction": "ltr",
     "script": "Latn",
     "copyright": {
@@ -29,5 +29,8 @@
         "updated": "2018-09-26",
         "revision": 1
     },
-    "tags": []
+    "tags": [
+        "byz"
+    ],
+    "description": "The 1851 New Testament by Baptist missionaries in Calcutta, in ISO romanization"
 }

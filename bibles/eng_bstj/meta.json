@@ -27,9 +27,12 @@
         "updated": "2026-03-12",
         "revision": 0
     },
-    "tags": [],
+    "tags": [
+        "literal2"
+    ],
     "partial": [
         "exo",
         "jer"
-    ]
+    ],
+    "description": "Brenton's Septuagint translation in updated American English"
 }

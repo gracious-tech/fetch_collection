@@ -27,8 +27,11 @@
         "updated": "2026-02-18",
         "revision": 0
     },
-    "tags": [],
+    "tags": [
+        "literal2"
+    ],
     "partial": [
         "jer"
-    ]
+    ],
+    "description": "Brenton's Septuagint translation with updated spelling, names and formatting"
 }

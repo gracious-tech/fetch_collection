@@ -5,7 +5,7 @@
         "english": "Darby Translation (1884)",
         "english_abbrev": "DBY"
     },
-    "year": 1884,
+    "year": 1890,
     "direction": "ltr",
     "copyright": {
         "licenses": [
@@ -27,5 +27,8 @@
         "updated": "2019-11-15",
         "revision": 0
     },
-    "tags": []
+    "tags": [
+        "literal2"
+    ],
+    "description": "A literal translation by J. N. Darby, a founder of the Brethren movement"
 }
