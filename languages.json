@@ -2328,12 +2328,6 @@
             "pop": 25500,
             "direction": "ltr"
         },
-        "asw": {
-            "local": "Australian Aborigines Sign Language",
-            "english": "Australian Aborigines Sign Language",
-            "pop": 0,
-            "direction": "ltr"
-        },
         "asx": {
             "local": "Asat",
             "english": "Muratayak",
@@ -3049,7 +3043,7 @@
             "direction": "ltr"
         },
         "azz": {
-            "local": "masehual tla’tol (ncj)",
+            "local": "masehual tla’tol",
             "english": "Highland Puebla Nahuatl",
             "pop": 125000,
             "direction": "ltr"
@@ -3343,7 +3337,7 @@
             "direction": "ltr"
         },
         "bcc": {
-            "local": "بلۏچی  Balòci",
+            "local": "بلۏچی Balòci",
             "english": "Southern Balochi",
             "pop": 3636700,
             "direction": "rtl"
@@ -3871,7 +3865,7 @@
             "direction": "ltr"
         },
         "bfo": {
-            "local": "Birifor, Northern",
+            "local": "Northern Birifor",
             "english": "Malba Birifor",
             "pop": 108000,
             "direction": "ltr"
@@ -4015,7 +4009,7 @@
             "direction": "ltr"
         },
         "bgp": {
-            "local": "بلۏچی  Balòci",
+            "local": "بلۏچی Balòci",
             "english": "Eastern Balochi",
             "pop": 2930800,
             "direction": "rtl"
@@ -4993,7 +4987,7 @@
             "direction": "ltr"
         },
         "bnj": {
-            "local": "Tawbuid, Eastern",
+            "local": "Eastern Tawbuid",
             "english": "Eastern Tawbuid",
             "pop": 7190,
             "direction": "ltr"
@@ -7045,7 +7039,7 @@
             "direction": "ltr"
         },
         "cbl": {
-            "local": "Chin, Bualkhaw",
+            "local": "Bualkhaw Chin",
             "english": "Bualkhaw Chin",
             "pop": 2500,
             "direction": "ltr"
@@ -7489,7 +7483,7 @@
             "direction": "ltr"
         },
         "chz": {
-            "local": "Chinantec, Ozumacín",
+            "local": "Ozumacín Chinantec",
             "english": "Ozumacín Chinantec",
             "pop": 3140,
             "direction": "ltr"
@@ -7939,7 +7933,7 @@
             "direction": "ltr"
         },
         "cnl": {
-            "local": "Chinantec, Lalana",
+            "local": "Lalana Chinantec",
             "english": "Lalana Chinantec",
             "pop": 10700,
             "direction": "ltr"
@@ -7975,7 +7969,7 @@
             "direction": "ltr"
         },
         "cnt": {
-            "local": "Chinantec, Tepetotutla",
+            "local": "Tepetotutla Chinantec",
             "english": "Tepetotutla Chinantec",
             "pop": 1850,
             "direction": "ltr"
@@ -8269,7 +8263,7 @@
             "direction": "ltr"
         },
         "crj": {
-            "local": "ᐄᔨᔫ ᐊᔨᒨᓐ Īyiyū Ayimūn",
+            "local": "ᐄᔨᔫ ᐊᔨᒨᓐ",
             "english": "Southern East Cree",
             "pop": 7310,
             "direction": "ltr"
@@ -8281,7 +8275,7 @@
             "direction": "ltr"
         },
         "crl": {
-            "local": "ᐄᔨᔫ ᐊᔨᒨᓐ Īyiyū Ayimūn",
+            "local": "ᐄᔨᔫ ᐊᔨᒨᓐ",
             "english": "Northern East Cree",
             "pop": 320,
             "direction": "ltr"
@@ -8443,7 +8437,7 @@
             "direction": "ltr"
         },
         "cso": {
-            "local": "Chinantec, Sochiapam",
+            "local": "Sochiapam Chinantec",
             "english": "Sochiapam Chinantec",
             "pop": 5800,
             "direction": "ltr"
@@ -8587,7 +8581,7 @@
             "direction": "ltr"
         },
         "ctu": {
-            "local": "Chol, Tumbalá",
+            "local": "Tumbalá Chol",
             "english": "Chol",
             "pop": 252000,
             "direction": "ltr"
@@ -8617,7 +8611,7 @@
             "direction": "ltr"
         },
         "cuc": {
-            "local": "Chinantec, Usila",
+            "local": "Usila Chinantec",
             "english": "Usila Chinantec",
             "pop": 7410,
             "direction": "ltr"
@@ -8677,7 +8671,7 @@
             "direction": "ltr"
         },
         "cut": {
-            "local": "Cuicatec, Teutila",
+            "local": "Teutila Cuicatec",
             "english": "Teutila Cuicatec",
             "pop": 3140,
             "direction": "ltr"
@@ -8701,7 +8695,7 @@
             "direction": "ltr"
         },
         "cux": {
-            "local": "Cuicatec, Tepeuxila",
+            "local": "Tepeuxila Cuicatec",
             "english": "Tepeuxila Cuicatec",
             "pop": 8680,
             "direction": "ltr"
@@ -9289,7 +9283,7 @@
             "direction": "ltr"
         },
         "dgi": {
-            "local": "Dagara, Wule",
+            "local": "Wule Dagara",
             "english": "Northern Dagara",
             "pop": 247000,
             "direction": "ltr"
@@ -10507,7 +10501,7 @@
             "direction": "ltr"
         },
         "dyi": {
-            "local": "Senoufo, Djimini",
+            "local": "Djimini Senoufo",
             "english": "Djimini Senoufo",
             "pop": 95500,
             "direction": "ltr"
@@ -11584,6 +11578,12 @@
             "local": "Fimaga",
             "english": "Fiwaga",
             "pop": 300,
+            "direction": "ltr"
+        },
+        "fjs": {
+            "local": "Fiji Sign Language",
+            "english": "Fiji Sign Language",
+            "pop": 0,
             "direction": "ltr"
         },
         "fkk": {
@@ -15037,7 +15037,7 @@
             "direction": "ltr"
         },
         "huu": {
-            "local": "Huitoto, Murui",
+            "local": "Murui Huitoto",
             "english": "Murui Huitoto",
             "pop": 1000,
             "direction": "ltr"
@@ -16141,7 +16141,7 @@
             "direction": "ltr"
         },
         "ixl": {
-            "local": "Ixil, San Juan Cotzal",
+            "local": "San Juan Cotzal Ixil",
             "english": "Ixil",
             "pop": 115000,
             "direction": "ltr"
@@ -17317,7 +17317,7 @@
             "direction": "ltr"
         },
         "kca": {
-            "local": "ханты ясаӈ hantĭ jasaŋ",
+            "local": "ханты ясаӈ",
             "english": "Khanty",
             "pop": 9580,
             "direction": "ltr"
@@ -18451,7 +18451,7 @@
             "direction": "ltr"
         },
         "kjs": {
-            "local": "Kewa, East",
+            "local": "East Kewa",
             "english": "East Kewa",
             "pop": 50000,
             "direction": "ltr"
@@ -19615,7 +19615,7 @@
             "direction": "ltr"
         },
         "krl": {
-            "local": "karjal kariela  karjala",
+            "local": "karjal kariela karjala",
             "english": "Karelian",
             "pop": 30600,
             "direction": "ltr"
@@ -20761,7 +20761,7 @@
             "direction": "ltr"
         },
         "kzf": {
-            "local": "Kaili, Da'a",
+            "local": "Da'a Kaili",
             "english": "Da'a Kaili",
             "pop": 3000,
             "direction": "ltr"
@@ -23023,7 +23023,7 @@
             "direction": "ltr"
         },
         "maj": {
-            "local": "Mazatec, Jalapa de Díaz",
+            "local": "Jalapa de Díaz Mazatec",
             "english": "Jalapa De Díaz Mazatec",
             "pop": 17500,
             "direction": "ltr"
@@ -23053,7 +23053,7 @@
             "direction": "ltr"
         },
         "maq": {
-            "local": "Mazateco, Chiquihuitlán",
+            "local": "Mazateco Chiquihuitlán",
             "english": "Chiquihuitlán Mazatec",
             "pop": 2500,
             "direction": "ltr"
@@ -23101,7 +23101,7 @@
             "direction": "ltr"
         },
         "maz": {
-            "local": "Jñatjo (mmc)Jñatrjo (maz)",
+            "local": "Jñatrjo",
             "english": "Central Mazahua",
             "pop": 147000,
             "direction": "ltr"
@@ -23167,7 +23167,7 @@
             "direction": "ltr"
         },
         "mbl": {
-            "local": "Tikmũ'ũn) Yĩy'ax",
+            "local": "Tikmũ'ũn Yĩy'ax",
             "english": "Maxakalí",
             "pop": 1270,
             "direction": "ltr"
@@ -24163,7 +24163,7 @@
             "direction": "ltr"
         },
         "mib": {
-            "local": "Mixteco, Atatláhuca",
+            "local": "Mixteco Atatláhuca",
             "english": "Atatláhuca Mixtec",
             "pop": 8300,
             "direction": "ltr"
@@ -24181,7 +24181,7 @@
             "direction": "rtl"
         },
         "mie": {
-            "local": "Mixtec, Ocotepec",
+            "local": "Ocotepec Mixtec",
             "english": "Ocotepec Mixtec",
             "pop": 6170,
             "direction": "ltr"
@@ -24193,7 +24193,7 @@
             "direction": "ltr"
         },
         "mig": {
-            "local": "Mixtec, San Miguel el Grande",
+            "local": "San Miguel el Grande Mixtec",
             "english": "San Miguel El Grande Mixtec",
             "pop": 6000,
             "direction": "ltr"
@@ -24229,7 +24229,7 @@
             "direction": "ltr"
         },
         "mim": {
-            "local": "Mixteco, Alacatlatzala",
+            "local": "Alacatlatzala Mixteco",
             "english": "Alacatlatzala Mixtec",
             "pop": 30000,
             "direction": "ltr"
@@ -24553,7 +24553,7 @@
             "direction": "ltr"
         },
         "mks": {
-            "local": "Mixtec, Silacayoapan",
+            "local": "Silacayoapan Mixtec",
             "english": "Silacayoapan Mixtec",
             "pop": 18700,
             "direction": "ltr"
@@ -24757,7 +24757,7 @@
             "direction": "ltr"
         },
         "mmc": {
-            "local": "Jñatjo (mmc)Jñatrjo (maz)",
+            "local": "Jñatjo",
             "english": "Michoacán Mazahua",
             "pop": 17500,
             "direction": "ltr"
@@ -25111,7 +25111,7 @@
             "direction": "ltr"
         },
         "mop": {
-            "local": "Maya, Mopán",
+            "local": "Mopán Maya",
             "english": "Mopán Maya",
             "pop": 12610,
             "direction": "ltr"
@@ -25243,7 +25243,7 @@
             "direction": "ltr"
         },
         "mpm": {
-            "local": "Mixtec, Yosondúa",
+            "local": "Yosondúa Mixtec",
             "english": "Yosondúa Mixtec",
             "pop": 2000,
             "direction": "ltr"
@@ -25699,7 +25699,7 @@
             "direction": "ltr"
         },
         "msm": {
-            "local": "Manobo, Agusan",
+            "local": "Agusan Manobo",
             "english": "Agusan Manobo",
             "pop": 60000,
             "direction": "ltr"
@@ -25777,7 +25777,7 @@
             "direction": "ltr"
         },
         "mta": {
-            "local": "Manobo, Cotabato",
+            "local": "Cotabato Manobo",
             "english": "Cotabato Manobo",
             "pop": 30000,
             "direction": "ltr"
@@ -26341,7 +26341,7 @@
             "direction": "ltr"
         },
         "mxb": {
-            "local": "Mixtec, Tezoatlán",
+            "local": "Tezoatlán Mixtec",
             "english": "Tezoatlán Mixtec",
             "pop": 5080,
             "direction": "ltr"
@@ -27085,7 +27085,7 @@
             "direction": "ltr"
         },
         "nch": {
-            "local": "Náhuatl, Huasteca Central",
+            "local": "Náhuatl Huasteca Central",
             "english": "Central Huasteca Nahuatl",
             "pop": 196000,
             "direction": "ltr"
@@ -27097,7 +27097,7 @@
             "direction": "ltr"
         },
         "ncj": {
-            "local": "masehual tla’tol (ncj)",
+            "local": "masehual tla’tol",
             "english": "Northern Puebla Nahuatl",
             "pop": 60000,
             "direction": "ltr"
@@ -27619,7 +27619,7 @@
             "direction": "ltr"
         },
         "ngu": {
-            "local": "Nahuatl, Guerrero",
+            "local": "Guerrero Nahuatl",
             "english": "Guerrero Nahuatl",
             "pop": 125000,
             "direction": "ltr"
@@ -27679,7 +27679,7 @@
             "direction": "ltr"
         },
         "nhe": {
-            "local": "Náhuatl, Huasteca Oriental",
+            "local": "Náhuatl Huasteca Oriental",
             "english": "Eastern Huasteca Nahuatl",
             "pop": 1730000,
             "direction": "ltr"
@@ -27703,7 +27703,7 @@
             "direction": "ltr"
         },
         "nhi": {
-            "local": "masehual tla’tol (ncj)",
+            "local": "masehual tla’tol",
             "english": "Zacatlán-Ahuacatlán-Tepetzintla Nahuatl",
             "pop": 17100,
             "direction": "ltr"
@@ -27769,7 +27769,7 @@
             "direction": "ltr"
         },
         "nhw": {
-            "local": "Nahuatl,  Huasteca Occidental",
+            "local": "Nahuatl Huasteca Occidental",
             "english": "Western Huasteca Nahuatl",
             "pop": 400000,
             "direction": "ltr"
@@ -28753,7 +28753,7 @@
             "direction": "ltr"
         },
         "npi": {
-            "local": "Nepalese",
+            "local": "नेपाली",
             "english": "Nepali",
             "pop": 24720300,
             "direction": "ltr"
@@ -30625,7 +30625,7 @@
             "direction": "ltr"
         },
         "ote": {
-            "local": "Otomi, Mezquital",
+            "local": "Mezquital Otomi",
             "english": "Mezquital Otomi",
             "pop": 88500,
             "direction": "ltr"
@@ -30661,7 +30661,7 @@
             "direction": "ltr"
         },
         "otq": {
-            "local": "Otomi, Querétaro",
+            "local": "Querétaro Otomi",
             "english": "Querétaro Otomi",
             "pop": 33000,
             "direction": "ltr"
@@ -30865,7 +30865,7 @@
             "direction": "ltr"
         },
         "pao": {
-            "local": "Paiute, Northern",
+            "local": "Northern Paiute",
             "english": "Northern Paiute",
             "pop": 700,
             "direction": "ltr"
@@ -31009,7 +31009,7 @@
             "direction": "ltr"
         },
         "pbs": {
-            "local": "Pame, Central",
+            "local": "Central Pame",
             "english": "Central Pame",
             "pop": 4350,
             "direction": "ltr"
@@ -31267,7 +31267,7 @@
             "direction": "ltr"
         },
         "pes": {
-            "local": "Farsi/Parsi",
+            "local": "فارسی",
             "english": "Iranian Persian",
             "pop": 52800000,
             "direction": "rtl"
@@ -31513,7 +31513,7 @@
             "direction": "ltr"
         },
         "pih": {
-            "local": "Pitkern-Norfolk  Pitcairn-Norfolk",
+            "local": "Pitkern-Norfolk Pitcairn-Norfolk",
             "english": "Pitcairn-Norfolk",
             "pop": 400,
             "direction": "ltr"
@@ -32089,7 +32089,7 @@
             "direction": "ltr"
         },
         "poe": {
-            "local": "Popoloca, San Juan Atzingo",
+            "local": "San Juan Atzingo Popoloca",
             "english": "San Juan Atzingo Popoloca",
             "pop": 3690,
             "direction": "ltr"
@@ -32107,7 +32107,7 @@
             "direction": "ltr"
         },
         "poh": {
-            "local": "Poqomchi, Occidental",
+            "local": "Poqomchi Occidental",
             "english": "Poqomchi'",
             "pop": 177000,
             "direction": "ltr"
@@ -32185,7 +32185,7 @@
             "direction": "ltr"
         },
         "pow": {
-            "local": "Popoloca, San Felipe Otlaltepec",
+            "local": "San Felipe Otlaltepec Popoloca",
             "english": "San Felipe Otlaltepec Popoloca",
             "pop": 3000,
             "direction": "ltr"
@@ -32767,7 +32767,7 @@
             "direction": "ltr"
         },
         "pww": {
-            "local": "Karen Pwo, Northern",
+            "local": "Northern Karen Pwo",
             "english": "Pwo Northern Karen",
             "pop": 60000,
             "direction": "ltr"
@@ -33403,7 +33403,7 @@
             "direction": "ltr"
         },
         "rej": {
-            "local": "Baso Jang  Baso Hejang",
+            "local": "Baso Jang Baso Hejang",
             "english": "Rejang",
             "pop": 350000,
             "direction": "ltr"
@@ -33679,7 +33679,7 @@
             "direction": "ltr"
         },
         "rml": {
-            "local": "Romani, Baltic",
+            "local": "Baltic Romani",
             "english": "Baltic Romani",
             "pop": 34010,
             "direction": "ltr"
@@ -36433,7 +36433,7 @@
             "direction": "ltr"
         },
         "srz": {
-            "local": "Mazandarani مازندرانی  Tabari طبری",
+            "local": "Mazandarani مازندرانی Tabari طبری",
             "english": "Shahmirzadi",
             "pop": 0,
             "direction": "rtl"
@@ -38287,7 +38287,7 @@
             "direction": "ltr"
         },
         "tig": {
-            "local": "ትግረ  ኻሳ",
+            "local": "ትግረ ኻሳ",
             "english": "Tigre",
             "pop": 1359000,
             "direction": "ltr"
@@ -38389,7 +38389,7 @@
             "direction": "ltr"
         },
         "tix": {
-            "local": "Tiwa, Southern",
+            "local": "Southern Tiwa",
             "english": "Southern Tiwa",
             "pop": 1600,
             "direction": "ltr"
@@ -38563,7 +38563,7 @@
             "direction": "ltr"
         },
         "tku": {
-            "local": "Totonac, Upper Necaxa",
+            "local": "Upper Necaxa Totonac",
             "english": "Upper Necaxa Totonac",
             "pop": 5800,
             "direction": "ltr"
@@ -39439,7 +39439,7 @@
             "direction": "ltr"
         },
         "trs": {
-            "local": "Triqui, Chicahuaxtla",
+            "local": "Chicahuaxtla Triqui",
             "english": "Chicahuaxtla Triqui",
             "pop": 4060,
             "direction": "ltr"
@@ -43716,6 +43716,12 @@
             "pop": null,
             "direction": "ltr"
         },
+        "xiw": {
+            "local": "Shiwa",
+            "english": "Shiwa",
+            "pop": 0,
+            "direction": "ltr"
+        },
         "xiy": {
             "local": "Shipaja",
             "english": "Xipaya",
@@ -44623,7 +44629,7 @@
             "direction": "ltr"
         },
         "xta": {
-            "local": "Mixteco, Xochapa",
+            "local": "Xochapa Mixteco",
             "english": "Alcozauca Mixtec",
             "pop": 10000,
             "direction": "ltr"
@@ -44779,7 +44785,7 @@
             "direction": "ltr"
         },
         "xuj": {
-            "local": "Kurumba, Jennu",
+            "local": "Jennu Kurumba",
             "english": "Jennu Kurumba",
             "pop": 101000,
             "direction": "ltr"
@@ -46453,7 +46459,7 @@
             "direction": "ltr"
         },
         "zaa": {
-            "local": "Zapotec, Sierra de Juárez",
+            "local": "Sierra de Juárez Zapotec",
             "english": "Sierra de Juárez Zapotec",
             "pop": 4000,
             "direction": "ltr"
@@ -46471,7 +46477,7 @@
             "direction": "ltr"
         },
         "zad": {
-            "local": "Zapoteco, Yaganiza",
+            "local": "Zapoteco Yaganiza",
             "english": "Cajonos Zapotec",
             "pop": 5000,
             "direction": "ltr"
@@ -46531,7 +46537,7 @@
             "direction": "ltr"
         },
         "zao": {
-            "local": "Zapotec, Ozolotepec",
+            "local": "Ozolotepec Zapotec",
             "english": "Ozolotepec Zapotec",
             "pop": 6500,
             "direction": "ltr"
@@ -46543,13 +46549,13 @@
             "direction": "ltr"
         },
         "zaq": {
-            "local": "Zapoteco, Aloápam",
+            "local": "Aloápam Zapoteco",
             "english": "Aloápam Zapotec",
             "pop": 3400,
             "direction": "ltr"
         },
         "zar": {
-            "local": "Zapotec, Rincón",
+            "local": "Rincón Zapotec",
             "english": "Rincón Zapotec",
             "pop": 29200,
             "direction": "ltr"
@@ -46561,7 +46567,7 @@
             "direction": "ltr"
         },
         "zat": {
-            "local": "Zapotec, Tabaá",
+            "local": "Tabaá Zapotec",
             "english": "Tabaa Zapotec",
             "pop": 2000,
             "direction": "ltr"
@@ -47167,7 +47173,7 @@
             "direction": "ltr"
         },
         "zos": {
-            "local": "Zoque, Francisco León",
+            "local": "Francisco León Zoque",
             "english": "Francisco León Zoque",
             "pop": 20000,
             "direction": "ltr"
@@ -47185,7 +47191,7 @@
             "direction": "ltr"
         },
         "zpc": {
-            "local": "Zapotec, Choapan",
+            "local": "Choapan Zapotec",
             "english": "Choapan Zapotec",
             "pop": 12000,
             "direction": "ltr"
@@ -47293,7 +47299,7 @@
             "direction": "ltr"
         },
         "zpu": {
-            "local": "Zapotec, Yalálag",
+            "local": "Yalálag Zapotec",
             "english": "Yalálag Zapotec",
             "pop": 3500,
             "direction": "ltr"
@@ -47395,7 +47401,7 @@
             "direction": "ltr"
         },
         "zsr": {
-            "local": "Zapotec, Southern Rincon",
+            "local": "Southern Rincon Zapotec",
             "english": "Southern Rincon Zapotec",
             "pop": 12000,
             "direction": "ltr"
@@ -47545,7 +47551,7 @@
             "direction": "ltr"
         },
         "zyp": {
-            "local": "Chin, Zyphe",
+            "local": "Zyphe Chin",
             "english": "Zyphe Chin",
             "pop": 20000,
             "direction": "ltr"
