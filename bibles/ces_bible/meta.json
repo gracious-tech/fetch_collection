@@ -5,7 +5,7 @@
         "english": "Bible, překlad 21. století",
         "english_abbrev": "BIBLE"
     },
-    "year": 2026,
+    "year": 2009,
     "direction": "ltr",
     "copyright": {
         "licenses": [
@@ -27,5 +27,10 @@
         "updated": "2026-09-30",
         "revision": 1
     },
-    "tags": []
+    "tags": [
+        "alex",
+        "literal3"
+    ],
+    "description": "A modern translation from the original languages, known as Bible21",
+    "description_local": "Moderní překlad z původních jazyků, známý jako Bible21"
 }

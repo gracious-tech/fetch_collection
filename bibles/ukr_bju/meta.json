@@ -5,7 +5,7 @@
         "english": "Ukrainian Bible (Bob Jones Uni.)",
         "english_abbrev": "BJU"
     },
-    "year": 1996,
+    "year": 1903,
     "direction": "ltr",
     "copyright": {
         "licenses": [
@@ -33,5 +33,10 @@
         "updated": "2025-01-31",
         "revision": 0
     },
-    "tags": []
+    "tags": [
+        "byz",
+        "literal2"
+    ],
+    "description": "The 1903 Kulish Bible, as published by Bob Jones University",
+    "description_local": "Біблія Куліша 1903 року у виданні Університету Боба Джонса"
 }
