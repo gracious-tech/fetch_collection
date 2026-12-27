@@ -15,7 +15,7 @@
             }
         ],
         "attribution": "public domain",
-        "attribution_url": "https://ebible.org/Scriptures/details.php?id=grcmt"
+        "attribution_url": "https://byzantinetext.com/study/editions/robinson-pierpont/"
     },
     "ids": {
         "ebible": "grcmt"
@@ -30,5 +30,6 @@
     "tags": [
         "byz"
     ],
-    "description": "Greek text representing the majority of manuscripts, by Robinson and Pierpont"
+    "description": "Greek text representing the majority of manuscripts, by Robinson and Pierpont",
+    "description_local": "Τὸ κείμενον τῶν πλείστων χειρογράφων, ἔκδοσις Robinson–Pierpont"
 }

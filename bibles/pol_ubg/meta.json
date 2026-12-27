@@ -15,7 +15,7 @@
             }
         ],
         "attribution": "Copyright © 2018 Fundacja Wrota Nadziei",
-        "attribution_url": "https://ebible.org/Scriptures/details.php?id=polubg"
+        "attribution_url": "https://www.wrotanadziei.org/"
     },
     "ids": {
         "ebible": "polubg"
@@ -27,5 +27,7 @@
         "updated": "2018-10-23",
         "revision": 0
     },
-    "tags": []
+    "tags": [],
+    "description": "The Gdańsk Bible of 1632 in modern Polish",
+    "description_local": "Biblia Gdańska z 1632 roku we współczesnej polszczyźnie"
 }

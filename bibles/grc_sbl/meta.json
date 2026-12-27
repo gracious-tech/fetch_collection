@@ -15,7 +15,7 @@
             }
         ],
         "attribution": "Copyright © 2010 Society of Biblical Literature and Logos Bible Software",
-        "attribution_url": "https://ebible.org/Scriptures/details.php?id=grcsbl"
+        "attribution_url": "https://github.com/Faithlife/SBLGNT"
     },
     "ids": {
         "ebible": "grcsbl"
@@ -30,5 +30,6 @@
     "tags": [
         "alex"
     ],
-    "description": "A modern critical Greek text edited by Michael W. Holmes"
+    "description": "A modern critical Greek text edited by Michael W. Holmes",
+    "description_local": "Νεωτέρα κριτικὴ ἔκδοσις ὑπὸ Michael W. Holmes"
 }

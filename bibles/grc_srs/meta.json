@@ -15,7 +15,7 @@
             }
         ],
         "attribution": "public domain",
-        "attribution_url": "https://ebible.org/Scriptures/details.php?id=grcsr"
+        "attribution_url": "https://github.com/jjmccollum/solid-rock-gnt"
     },
     "ids": {
         "ebible": "grcsr"
@@ -31,5 +31,6 @@
         "byz"
     ],
     "provenance": "RP",
-    "description": "Byzantine Greek text with notes comparing many printed editions"
+    "description": "Byzantine Greek text with notes comparing many printed editions",
+    "description_local": "Βυζαντινὸν κείμενον μετὰ σημειώσεων περὶ πολλῶν ἐκδόσεων"
 }
